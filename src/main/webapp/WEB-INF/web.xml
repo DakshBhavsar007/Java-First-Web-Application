@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                      https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+  version="6.0"
+  metadata-complete="true">
+  
+  <welcome-file-list>
+  	<welcome-file>studentregister.jsp</welcome-file>
+  </welcome-file-list>
+
+
+	<context-param>
+		<param-name>lang1</param-name>
+		<param-value>C Language</param-value>
+	</context-param>
+	<context-param>
+		<param-name>lang2</param-name>
+		<param-value>C++ Language</param-value>
+	</context-param>
+	<context-param>
+		<param-name>lang3</param-name>
+		<param-value>CoreJava</param-value>
+	</context-param>
+	<context-param>
+		<param-name>lang4</param-name>
+		<param-value>Python</param-value>
+	</context-param>
+	<context-param>
+		<param-name>lang5</param-name>
+		<param-value>Jsp-Servlet</param-value>
+	</context-param>
+
+
+
+
+
+	<servlet>
+		<servlet-name>abc</servlet-name>
+		<servlet-class>com.royal.controller.FirstServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>abc</servlet-name>
+		<url-pattern>/xyz</url-pattern>	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>def</servlet-name>
+		<servlet-class>com.royal.controller.SecondServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>def</servlet-name>
+		<url-pattern>/royal</url-pattern>	
+	</servlet-mapping>
+	
+	
+	<servlet>
+		<servlet-name>DiamondServlet</servlet-name>
+		<servlet-class>com.royal.controller.DiamondServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>DiamondServlet</servlet-name>
+		<url-pattern>/DiamondServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	<servlet>
+		<servlet-name>LoginServlet</servlet-name>
+		<servlet-class>com.royal.controller.LoginServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>LoginServlet</servlet-name>
+		<url-pattern>/LoginServlet</url-pattern>	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>ThirdServlet</servlet-name>
+		<servlet-class>com.royal.controller.ThirdServlet</servlet-class>
+		
+		<init-param>
+			<param-name>urlName</param-name>
+			<param-value>jdbc:mysql://localhost:3306/test</param-value>
+		</init-param>
+		
+		<init-param>
+			<param-name>driverClass</param-name>
+			<param-value>com.mysql.jdbc.Driver</param-value>
+		</init-param>
+
+		<init-param>
+			<param-name>userName</param-name>
+			<param-value>root</param-value>
+		</init-param>
+		
+		<init-param>
+			<param-name>password</param-name>
+			<param-value>root</param-value>
+		</init-param>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>ThirdServlet</servlet-name>
+		<url-pattern>/thirdServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	
+	<servlet>
+		<servlet-name>FourthServlet</servlet-name>
+		<servlet-class>com.royal.controller.FourthServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>FourthServlet</servlet-name>
+		<url-pattern>/fourthServlet</url-pattern>	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>FifthServlet</servlet-name>
+		<servlet-class>com.royal.controller.FifthServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>FifthServlet</servlet-name>
+		<url-pattern>/FifthServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	
+	<servlet>
+		<servlet-name>SixthServlet</servlet-name>
+		<servlet-class>com.royal.controller.SixthServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>SixthServlet</servlet-name>
+		<url-pattern>/SixthServlet</url-pattern>	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>SeventhServlet</servlet-name>
+		<servlet-class>com.royal.controller.SeventhServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>SeventhServlet</servlet-name>
+		<url-pattern>/SeventhServlet</url-pattern>	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>EighthServlet</servlet-name>
+		<servlet-class>com.royal.controller.EighthServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>EighthServlet</servlet-name>
+		<url-pattern>/EighthServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	<servlet>
+		<servlet-name>NinethServlet</servlet-name>
+		<servlet-class>com.royal.controller.NinethServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>NinethServlet</servlet-name>
+		<url-pattern>/NinethServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	<servlet>
+		<servlet-name>TenthServlet</servlet-name>
+		<servlet-class>com.royal.controller.TenthServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>TenthServlet</servlet-name>
+		<url-pattern>/TenthServlet</url-pattern>	
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>EleventhServlet</servlet-name>
+		<servlet-class>com.royal.controller.EleventhServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>EleventhServlet</servlet-name>
+		<url-pattern>/EleventhServlet</url-pattern>	
+	</servlet-mapping>
+
+
+	<servlet>
+		<servlet-name>TwelveServlet</servlet-name>
+		<servlet-class>com.royal.controller.TwelveServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>TwelveServlet</servlet-name>
+		<url-pattern>/TwelveServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	<servlet>
+		<servlet-name>ThirteenServlet</servlet-name>
+		<servlet-class>com.royal.controller.ThirteenServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>ThirteenServlet</servlet-name>
+		<url-pattern>/ThirteenServlet</url-pattern>	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>FourteenServlet</servlet-name>
+		<servlet-class>com.royal.controller.FourteenServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>FourteenServlet</servlet-name>
+		<url-pattern>/FourteenServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	<servlet>
+		<servlet-name>FifteenServlet</servlet-name>
+		<servlet-class>com.royal.controller.FifteenServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>FifteenServlet</servlet-name>
+		<url-pattern>/FifteenServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	<servlet>
+		<servlet-name>InsertStudentServlet</servlet-name>
+		<servlet-class>com.royal.controller.InsertStudentServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>InsertStudentServlet</servlet-name>
+		<url-pattern>/InsertStudentServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	<servlet>
+		<servlet-name>ListStudentServlet</servlet-name>
+		<servlet-class>com.royal.controller.ListStudentServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>ListStudentServlet</servlet-name>
+		<url-pattern>/ListStudentServlet</url-pattern>	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>DeleteStudentServlet</servlet-name>
+		<servlet-class>com.royal.controller.DeleteStudentServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>DeleteStudentServlet</servlet-name>
+		<url-pattern>/DeleteStudentServlet</url-pattern>	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>EditStudentServlet</servlet-name>
+		<servlet-class>com.royal.controller.EditStudentServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>EditStudentServlet</servlet-name>
+		<url-pattern>/EditStudentServlet</url-pattern>	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>UpdateStudentServlet</servlet-name>
+		<servlet-class>com.royal.controller.UpdateStudentServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>UpdateStudentServlet</servlet-name>
+		<url-pattern>/UpdateStudentServlet</url-pattern>	
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>LogoutServlet</servlet-name>
+		<servlet-class>com.royal.controller.LogoutServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>LogoutServlet</servlet-name>
+		<url-pattern>/LogoutServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	<servlet>
+		<servlet-name>SeventeenServlet</servlet-name>
+		<servlet-class>com.royal.controller.SeventeenServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>SeventeenServlet</servlet-name>
+		<url-pattern>/SeventeenServlet</url-pattern>	
+	</servlet-mapping>
+	
+	
+	<servlet>
+		<servlet-name>EighteenServlet</servlet-name>
+		<servlet-class>com.royal.controller.EighteenServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>EighteenServlet</servlet-name>
+		<url-pattern>/EighteenServlet</url-pattern>	
+	</servlet-mapping>
+
+
+	<servlet>
+		<servlet-name>TwentyServlet</servlet-name>
+		<servlet-class>com.royal.controller.TwentyServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+	<servlet-name>TwentyServlet</servlet-name>
+		<url-pattern>/TwentyServlet</url-pattern>	
+	</servlet-mapping>
+
+	<listener>
+		<display-name>TestServletRequestListener</display-name>
+		<listener-class>com.royal.listener.TestServletRequestListener</listener-class>	
+	</listener>
+	
+	<listener>
+		<display-name>TestServletRequestAttributeListener</display-name>
+		<listener-class>com.royal.listener.TestServletRequestAttributeListener</listener-class>	
+	</listener>
+	
+	<listener>
+		<display-name>TestServletSessionListener</display-name>
+		<listener-class>com.royal.listener.TestServletSessionListener</listener-class>	
+	</listener>
+	
+	<listener>
+		<display-name>TestServletSessionAttributeListener</display-name>
+		<listener-class>com.royal.listener.TestServletSessionAttributeListener</listener-class>	
+	</listener>
+
+
+	<listener>
+		<display-name>TestServletContextListener</display-name>
+		<listener-class>com.royal.listener.TestServletContextListener</listener-class>	
+	</listener>
+	
+	<listener>
+		<display-name>TestServletContextAttributeListener</display-name>
+		<listener-class>com.royal.listener.TestServletContextAttributeListener</listener-class>	
+	</listener>
+	
+	
+	
+	<filter>
+		<filter-name>TestFilter</filter-name>
+		<filter-class>com.royal.filter.TestFilter</filter-class>
+	</filter>
+	<filter-mapping>
+		<filter-name>TestFilter</filter-name>
+		<url-pattern>/TwentyServlet</url-pattern>	
+	</filter-mapping>
+	
+	
+	
+</web-app>
